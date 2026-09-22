@@ -1,4 +1,4 @@
-<h1 align="center">⚡ 8-Bit Arithmetic Logic Unit (ALU) in Verilog</h1>
+<h1 align="center"> 8-Bit Arithmetic Logic Unit (ALU) in Verilog</h1>
 
 <p align="center">
 A clean, modular, and synthesizable 8-bit Arithmetic Logic Unit (ALU) designed in Verilog HDL,  
